@@ -1,11 +1,8 @@
 import prompt from "prompt-sync";
 import dotenv from "dotenv";
-
-
-
 dotenv.config();
 const input = prompt();
-const
+
 
 // ENV VARIABLES
 const apiAccount = process.env.API_ClOUDFARE_Account_id;
@@ -19,10 +16,9 @@ let messages = [
   {
     role: "system",
     content: `You are an AI agent answer all question on codex academy, decline to anwswer questions that dont apply to codex`
-    1)what is the number to codex academy
-    2)who are the founders
-    3) The mission statement
-    4) decline to answer non codex questions
+
+
+    
   }
 ];
 
